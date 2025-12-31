@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* Fix for small screens */
+@layer base {
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
+  
+  body {
+    @apply text-base;
+    font-size: 16px;
+  }
+}
+
+/* Better font sizes for mobile */
+@media (max-width: 640px) {
+  html {
+    font-size: 15px;
+  }
+  
+  h1 {
+    font-size: 1.75rem !important;
+  }
+  
+  h2 {
+    font-size: 1.5rem !important;
+  }
+  
+  h3 {
+    font-size: 1.25rem !important;
+  }
+  
+  p, span, button, input {
+    font-size: 0.9375rem !important;
+  }
+}
+
+/* Fix modal backdrop */
+.fixed {
+  position: fixed;
+}
+
+.absolute {
+  position: absolute;
+}
+
+.relative {
+  position: relative;
+}
+
+/* Prevent body scroll when modal is open */
+body.modal-open {
+  overflow: hidden;
+}
+
+/* Better touch targets for mobile */
+button, 
+a {
+  @apply min-h-[44px] min-w-[44px];
+}
+
+input, 
+select, 
+textarea {
+  @apply text-base;
+}
